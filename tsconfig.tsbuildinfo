@@ -1,0 +1,1 @@
+{"root":["./vite.config.ts","./dist/src/components/todo/todoinput.d.ts","./dist/src/hooks/usetodos.d.ts","./dist/src/lib/utils.d.ts","./dist/src/types/index.d.ts","./src/components/todo/todoinput.tsx","./src/hooks/usetodos.ts","./src/lib/utils.ts","./src/types/index.ts"],"errors":true,"version":"5.9.3"}
